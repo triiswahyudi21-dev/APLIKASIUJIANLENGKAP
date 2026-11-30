@@ -4848,8 +4848,8 @@
 
         function getKopWebEmailLine(cfg) {
             const parts = [];
-            if (cfg.website) parts.push(`laman ${cfg.website}`);
-            if (cfg.email) parts.push(`e-mail : ${cfg.email}`);
+            if (cfg.website) parts.push(`Laman: ${cfg.website}`);
+            if (cfg.email) parts.push(`E-mail: ${cfg.email}`);
             return parts.join(' ');
         }
 
@@ -5050,7 +5050,7 @@
                 return `<article class="room-number-paper bg-white mx-auto mb-6 border-2 border-black rounded-xl p-6 flex flex-col" style="width:190mm; min-height:277mm; box-sizing:border-box; page-break-after:always;">
                     <header class="room-number-letterhead flex items-center justify-between gap-4 border-b-4 border-black pb-3">
                         <img class="room-number-logo" src="${leftLogo}" alt="Logo Pemkab" style="width:22mm;height:24mm;object-fit:contain">
-                        <div class="room-number-letterhead-text text-center flex-1 leading-tight"><div class="room-number-gov font-bold text-lg">${escapeHtml(cfg.gov1)}</div><div class="room-number-school font-bold text-2xl">${escapeHtml(cfg.school)}</div><div class="room-number-address">${escapeHtml(cfg.address)}</div><div class="room-number-contact">laman ${escapeHtml(cfg.website)} · e-mail : ${escapeHtml(cfg.email)}</div></div>
+                        <div class="room-number-letterhead-text text-center flex-1 leading-tight"><div class="room-number-gov font-bold text-lg">${escapeHtml(cfg.gov1)}</div><div class="room-number-school font-bold text-2xl">${escapeHtml(cfg.school)}</div><div class="room-number-address">${escapeHtml(cfg.address)}</div><div class="room-number-contact">Laman: ${escapeHtml(cfg.website)} · E-mail: ${escapeHtml(cfg.email)}</div></div>
                         <img class="room-number-logo" src="${rightLogo}" alt="Logo Sekolah" style="width:22mm;height:24mm;object-fit:contain">
                     </header>
                     <div class="room-number-title text-center font-bold mt-4 leading-snug uppercase" style="font-size:18pt">${escapeHtml(cfg.examName)}<br>TAHUN PELAJARAN ${escapeHtml(cfg.tapel)}</div>
@@ -6810,7 +6810,7 @@
                 g('ba-school-name').textContent=g('cfg-school')?.value||'SMP NEGERI 3 BESUKI';
                 g('ba-address').textContent=g('cfg-address')?.value||'';
                 const w=g('cfg-website')?.value?.trim(), e=g('cfg-email')?.value?.trim();
-                g('ba-web-email').textContent=[w?'laman '+w:'',e?'e-mail : '+e:''].filter(Boolean).join(' ');
+                g('ba-web-email').textContent=[w?'Laman: '+w:'',e?'E-mail: '+e:''].filter(Boolean).join(' ');
                 const sem=g('cfg-semester')?.value||'Ganjil';
                 g('ba-semester-preview').textContent=sem.toUpperCase();
                 ['ba-semester-a','ba-semester-b','ba-semester-room','ba-semester-c'].forEach(id=>{if(g(id))g(id).textContent=sem;});
