@@ -7730,3 +7730,27 @@ function printAsasCoverOnly() {
   else formatSidebarMenu();
 })();
 </script>
+
+
+<style id="force-sidebar-menu-font-14-final">
+/* Paksa seluruh tulisan pada daftar menu menjadi 14px; aturan ini diletakkan paling akhir agar mengalahkan aturan lama dan tampilan mobile. */
+@media screen {
+  body > header.no-print nav button,
+  body > header.no-print nav button span,
+  body > header.no-print nav button .menu-number,
+  body > header.no-print nav button .menu-label {
+    font-size: 14px !important;
+    line-height: 1.25 !important;
+  }
+  body > header.no-print nav button .menu-number {
+    min-width: 34px !important; width: auto !important; height: auto !important;
+    min-height: 30px !important; padding: 2px 5px !important;
+  }
+  body > header.no-print nav button .menu-label {
+    display: block !important; white-space: normal !important;
+  }
+  body > header.no-print nav button {
+    min-height: 48px !important; height: auto !important;
+  }
+}
+</style>
